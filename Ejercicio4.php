@@ -14,6 +14,7 @@
     <input type="number" name="altura" step="0.0001" required>
     <br>
     <input type="submit" name="calcular" value="Calcular Área">
+
   </form>
   <?php
       function calcularAreaTriangulo($base, $altura){
@@ -26,6 +27,9 @@
         $altura = $_POST['altura'];
         $areaTriangulo = calcularAreaTriangulo($base, $altura);
         echo "El área del triángulo es: " . $areaTriangulo;
+
+        addslashes($areaTriangulo);
+
       }
 ?>
 </body>
